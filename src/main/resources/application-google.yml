@@ -8,4 +8,5 @@ cloud:
       secret-key: "REMOVED"
     region:
       static: "ap-south-1"
+    stack:
       auto: false
