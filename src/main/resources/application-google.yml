@@ -1,0 +1,12 @@
+# aws 설정
+# S3 bucket region
+#key
+cloud:
+  aws:
+    credentials:
+      access-key: "REMOVED"
+      secret-key: "REMOVED"
+    region:
+      static: "ap-south-1"
+    stack:
+      auto: false
